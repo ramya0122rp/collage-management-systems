@@ -1,0 +1,16 @@
+Name: Artifact Demo
+
+push:on
+
+jobs:
+   build:
+      runs-on: ubuntu-latest
+      steps:
+        -runs: /
+              mkdir temp
+              echo "alpha">temp/alpha.html
+
+          -users:actions/upload-artifacts@v4
+           with:
+             name:files
+             path:temp/
